@@ -1,10 +1,6 @@
 name: Apply installer UI fix
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/apply-install-fix.yml
   workflow_dispatch:
 
 permissions:
