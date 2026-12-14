@@ -1,14 +1,7 @@
 name: Mirror IPA Strong in 250-app batches
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/build_ipastrong_chunks.py
-      - .github/workflows/ipastrong-chunks.yml
   workflow_dispatch:
-  schedule:
-    - cron: "17 */2 * * *"
 
 permissions:
   contents: write
